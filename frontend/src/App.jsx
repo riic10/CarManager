@@ -65,7 +65,6 @@ export default function App() {
         <div className="app">
             <header>
                 <h1>Car Collection Manager</h1>
-                <p className="tagline">Your online garage</p>
                 <p className="count">{cars.length} car{cars.length !== 1 ? "s" : ""}</p>
             </header>
 

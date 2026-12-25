@@ -9,7 +9,6 @@
   padding-bottom: 20px;
 }
 .app header h1 { margin: 0 0 4px; font-size: 32px; }
-.app header .tagline { color: var(--text); margin-bottom: 8px; }
 .app header .count { font-size: 14px; color: var(--text); }
 
 /* Filter bar */
